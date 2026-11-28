@@ -289,7 +289,7 @@ export default function App() {
 
         {/* GitHub Repository Button */}
         <a
-          href="https://github.com"
+          href="https://github.com/thschmid/molecular-formula-app"
           target="_blank"
           rel="noopener noreferrer"
           style={{
